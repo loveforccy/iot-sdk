@@ -11,9 +11,11 @@ Makefile
 
 # Compiled objects
 *.o
-*.a
 *.so
 *.so.*
+
+# Ignore third-party libraries but keep SDK library
+third_party/**/*.a
 
 # IDE
 .vscode/
