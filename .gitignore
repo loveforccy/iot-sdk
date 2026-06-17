@@ -2,7 +2,6 @@
 build/
 third_party/build/
 third_party/install/
-install/
 
 # CMake
 CMakeCache.txt
